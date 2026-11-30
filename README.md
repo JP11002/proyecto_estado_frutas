@@ -31,7 +31,7 @@ interfaz gráfica con foto y cámara. El informe IEEE está en `docs/informe_fin
 | Nombre | GitHub |
 |---|---|
 | Juan Pablo Serrano |  [@JP11002](https://github.com/JP11002) |
-| Felipe Calderon | @usuario |
+| Felipe Calderon | [Philipk84](https://github.com/Philipk84) |
 | Juan Andres Castaño | @usuario |
 
 ## Objetivo del proyecto
